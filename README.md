@@ -72,9 +72,9 @@ Exploring explainable machine learning approaches for financial market analysis 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Karthikendra&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=Karthikendra&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" height="180"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Karthikendra&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Karthikendra&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="180"/>
 
 </div>
 
@@ -84,7 +84,7 @@ Exploring explainable machine learning approaches for financial market analysis 
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Karthikendra&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5FF&fire=00F5FF&currStreakLabel=00F5FF" />
+<img src="https://streak-stats.demolab.com?user=Karthikendra&theme=tokyonight&hide_border=true&border_radius=10" width="80%"/>
 
 </div>
 
