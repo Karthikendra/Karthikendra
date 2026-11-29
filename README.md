@@ -84,7 +84,7 @@ Exploring explainable machine learning approaches for financial market analysis 
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Karthikendra&theme=tokyonight&hide_border=true&border_radius=10" width="63.5%"/>
+<img src="https://streak-stats.demolab.com?user=Karthikendra&theme=tokyonight&hide_border=true&border_radius=10" width="61.5%"/>
 
 </div>
 
