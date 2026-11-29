@@ -63,6 +63,7 @@
 Exploring explainable machine learning approaches for financial market analysis using Indian equity market data.
 
 **Focus:** Machine Learning • SHAP • Financial Data • Explainable AI  • LIME
+🔗 [View Project]((https://github.com/Karthikendra/NIFTY-50-Explainable-AI))
 
 ---
 
